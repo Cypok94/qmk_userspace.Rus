@@ -1,6 +1,6 @@
 {
     "userspace_version": "1.1",
     "build_targets": [
-        ["my40", "default"]
+        ["handwired/onekey/rp2040", "my40"]
     ]
 }
