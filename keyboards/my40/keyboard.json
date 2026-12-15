@@ -1,5 +1,7 @@
 {
     "keyboard_name": "my40",
+    "manufacturer": "Cypok94",
+    "maintainer": "Cypok94",
     "processor": "RP2040",
     "bootloader": "rp2040",
     "diode_direction": "COL2ROW",
